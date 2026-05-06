@@ -1,0 +1,32 @@
+###
+GET http://localhost:8081/location
+
+###
+GET http://localhost:8081/location/1
+
+###
+POST http://localhost:8081/location
+Content-Type: application/json
+
+{
+  "personId": 1,
+  "city": "Moscow",
+  "country": "Russia",
+  "latitude": 55.75583333,
+  "longitude": 37.6173
+}
+
+###
+PUT http://localhost:8081/location/1
+Content-Type: application/json
+
+{
+  "personId": 1,
+  "city": "Saint Petersburg",
+  "country": "Russia",
+  "latitude": 59.934333333333333333333333,
+  "longitude": 30.3351
+}
+
+###
+DELETE http://localhost:8081/location/1
