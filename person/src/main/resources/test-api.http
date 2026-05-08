@@ -1,0 +1,40 @@
+### CREATE
+POST http://localhost:8080/person
+Content-Type: application/json
+
+{
+  "firstname": "John",
+  "surname": "Doe",
+  "lastname": "Smith",
+  "birthday": "1990-01-15",
+  "location": "Moscow"
+}
+
+
+###
+GET http://localhost:8080/person
+Accept: application/json
+
+###
+GET http://localhost:8080/person/1
+Accept: application/json
+
+###
+PUT http://localhost:8080/person/65
+Content-Type: application/json
+
+{
+  "firstname": "Jane",
+  "surname": "Doe",
+  "lastname": "Smith",
+  "birthday": "1990-01-15",
+  "location": "Moscow"
+}
+
+###
+GET http://localhost:8080/person/2/weather
+Accept: application/json
+
+###
+DELETE http://localhost:8080/person/1
+

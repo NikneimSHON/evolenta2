@@ -68,7 +68,8 @@ public class LocationController {
     }
 
     @GetMapping("/weather")
-    public ResponseEntity<Weather> getWeatherForLocation(@RequestParam String name) {
+    public ResponseEntity<
+            Weather> getWeatherForLocation(@RequestParam String name) {
         return repository.findByName(name).map(location -> {
             String url = String.format("%s?lat=%s&lon=%s",
                     urlWeather, location.getLatitude(), location.getLongitude());
