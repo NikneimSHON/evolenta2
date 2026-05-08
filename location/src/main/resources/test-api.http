@@ -2,31 +2,31 @@
 GET http://localhost:8081/location
 
 ###
-GET http://localhost:8081/location/1
+GET http://localhost:8081/location?name=Moscow
 
 ###
 POST http://localhost:8081/location
 Content-Type: application/json
 
 {
-  "personId": 1,
-  "city": "Moscow",
-  "country": "Russia",
-  "latitude": 55.75583333,
+  "name": "Moscow",
+  "latitude": 55.7558,
   "longitude": 37.6173
 }
 
 ###
-PUT http://localhost:8081/location/1
+PUT http://localhost:8081/location?name=Moscow
 Content-Type: application/json
 
 {
-  "personId": 1,
-  "city": "Saint Petersburg",
-  "country": "Russia",
-  "latitude": 59.934333333333333333333333,
-  "longitude": 30.3351
+  "name": "Moscow",
+  "latitude": 55.7558,
+  "longitude": 37.6200
 }
 
 ###
-DELETE http://localhost:8081/location/1
+DELETE http://localhost:8081/location?name=Moscow
+
+###
+GET http://localhost:8081/location/weather?name=Moscow
+

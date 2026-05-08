@@ -8,6 +8,7 @@ import java.util.Optional;
 
 @Service
 public class LocationService {
+    /*
 
     private final LocationRepository locationRepository;
 
@@ -50,4 +51,6 @@ public class LocationService {
         locationRepository.deleteById(id);
         return true;
     }
+
+     */
 }
