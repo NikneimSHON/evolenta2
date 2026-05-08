@@ -1,0 +1,2 @@
+###
+GET https://api.openweathermap.org/data/2.5/weather?lat=55.755&lon=37.6173&units=metric&appid=6e95e55d1b4b0c95bd1909baebdf4273
